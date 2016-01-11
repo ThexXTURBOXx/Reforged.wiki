@@ -1,0 +1,21 @@
+# Battleaxe
+
+## General
+
++ Category: [[Medieval]]
++ Texture: ![Battleaxe Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/battleaxe_iron.png)
++ Melee damage: 
+
+## Special
+
+The battleaxe can be used as a powerful weapon and does more damage than a sword.
+
+Apart from that, it can chop wood faster than a normal axe, but takes more damage when used that way.
+
+## Crafting
+
+## Enchantments
+
+## Advice
+
+The battleaxe is a solid choice when you have resources to spare to speed up woodcutting or when you only occasionally need wood and want to have a weapon ready at all times. It is more powerful than an axe or a sword, but also more expensive than both.
