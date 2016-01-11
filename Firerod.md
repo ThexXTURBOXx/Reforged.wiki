@@ -2,7 +2,8 @@
 
 ## General
 
-+ Category: [[Primitive]]
++ Age: [[Primitive]]
++ Roles: [[Hunting]], [[Melee]]
 + Texture: ![Firerod Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/firerod.png)
 + Melee damage: 1.5
 
@@ -21,6 +22,6 @@ A firerod always breaks on use.
 ## Advice
 
 Like most primitive weapons, the firerod is most useful in the early stage of the game.
-It is relatively cheap hunter's weapon and can be used to kill and immediately cook animals.
+It is a relatively cheap hunter's weapon and can be used to kill and immediately cook animals.
 
 *We highly discourage using firerods in close combat with zombies!*
