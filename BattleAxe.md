@@ -2,7 +2,8 @@
 
 ## General
 
-+ Category: [[Medieval]]
++ Age: [[Medieval]]
++ Roles: [[Melee]], [[Tool]]
 + Texture: ![Battleaxe Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/battleaxe_iron.png)
 + Melee damage: 
 
