@@ -3,7 +3,7 @@
 ## General
 
 + Age: [[Gunpowder]]
-+ Roles: [[Siege]], [[Crowd Control]]
++ Roles: [[Crowd Control]], [[Siege]]
 + Texture: ![Nest of Bees Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/nest_of_bees.png)
 + Melee damage: 1
 
