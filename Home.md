@@ -8,7 +8,7 @@ Welcome to the Reforged wiki!
 + [[Firerod]]
 + [[Battle Axe]]
 
-## In Progress
+## WIP
 (codes are being written)
 
 + [[Boomerang]]
