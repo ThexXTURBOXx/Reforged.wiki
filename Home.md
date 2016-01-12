@@ -28,6 +28,8 @@ Welcome to the Reforged wiki!
 ## Ideas
 (basically whatever comes to mind...might get done...eventually)
 
++ [[Mortar]]
+
 ### Pitch
 
 + [[Pitch Effect]]
