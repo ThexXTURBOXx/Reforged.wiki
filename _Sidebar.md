@@ -1,12 +1,12 @@
  + [[Home]]
- + [[Items]]
-   + [[Finished]]
+ + Items
+   + Finished
      + [[Battle Axe]]
      + [[Firerod]]
-   + [[WIP]]
+   + WIP
      + [[Boomerang]]
      + [[Nest Of Bees]]
-   + [[Planned]]
+   + Planned
      + [[Blunderbuss]]
      + [[Javelin]]
      + [[Knife]]
@@ -14,9 +14,9 @@
      + [[Musket]]
      + [[Rapier]]
      + [[Sabre]]
-   + [[Ideas]]
+   + Ideas
      + [[Mortar]]
- + [[Pitch]]
+ + Pitch
    + [[Pitch Effect]]
    + [[Pitch Block]]
    + [[Pitch Bomb]]
