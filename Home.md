@@ -3,20 +3,33 @@ Welcome to the Reforged wiki!
 # Status of Weapons
 
 ## Finished
-
 (might be tweaked in future)
 
 + [[Firerod]]
-+ [[BattleAxe]]
++ [[Battle Axe]]
 
 ## In Progress
+(codes is being written)
 
 + [[Boomerang]]
 + [[Nest of Bees]]
 
 ## Planned
+(design ideas and/or textures exist)
 
++ [[Sabre]]
++ [[Lance]]
 + [[Rapier]]
 + [[Musket]]
 + [[Blunderbuss]]
 + [[Javelin]]
++ [[Knife]]
+
+## Ideas
+(basically whatever comes to mind...might get done...eventually)
+
+### Pitch
+
++ [[Pitch Effect]]
++ [[Pitch Block]]
++ [[Pitch Bomb]]
