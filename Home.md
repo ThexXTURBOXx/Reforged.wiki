@@ -9,7 +9,7 @@ Welcome to the Reforged wiki!
 + [[Battle Axe]]
 
 ## In Progress
-(codes is being written)
+(codes are being written)
 
 + [[Boomerang]]
 + [[Nest of Bees]]
