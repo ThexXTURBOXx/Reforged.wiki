@@ -21,13 +21,13 @@ When right clicked in hand, you will throw a Boomerang. When the development of 
 
 ## Advice
 
-This weapon is still WIP, so don't use it until it's finished (It will break your world!).
-The Boomerang won't break! It comes back to you, when thrown. It has a good amount of damage. Depending on what Boomerang you take, the damage will be higher or lower.
+This weapon is still WIP, so don't use it until it's finished (It will break your world!). <br>
+The Boomerang won't break! It comes back to you, when thrown. It has a good amount of damage. Depending on what Boomerang you take, the damage will be higher or lower. <br>
 
 ## Future Thoughts
 
-The Wooden Boomerang does only a little amount of damage and doesn't throw very far.
-The Stone Boomerang does some damage and throws further.
-The Iron Boomerang does nice damage, has a little chance to crit and throws further.
-The Golden Boomerang is like the Iron Boomerang, but throws further.
-The Diamond Boomerang does very good damage, crits with a decent chance and throws farest of all Boomerangs.
+The Wooden Boomerang does only a little amount of damage and doesn't throw very far. <br>
+The Stone Boomerang does some damage and throws further. <br>
+The Iron Boomerang does nice damage, has a little chance to crit and throws further. <br>
+The Golden Boomerang is like the Iron Boomerang, but throws further. <br>
+The Diamond Boomerang does very good damage, crits with a decent chance and throws farest of all Boomerangs. <br>
