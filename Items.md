@@ -1,5 +1,3 @@
-# Status of Weapons
-
 ## Finished
 (might be tweaked in future)
 
