@@ -12,7 +12,10 @@
      + [[Sabre]]
    + [[Gunpowder]]
      + [[Nest Of Bees]]
-   + [[Rest]]
+   + [[Crowd Control]]
+   + [[Siege]]
+   + [[Cavalry]]
+   + Rest
      + [[Blunderbuss]]
      + [[Lance]]
      + [[Musket]]
