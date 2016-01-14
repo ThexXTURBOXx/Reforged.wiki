@@ -1,20 +1,19 @@
  + [[Home]]
  + Items
-   + Finished
-     + [[Battle Axe]]
-     + [[Firerod]]
-   + WIP
+   + [[Primitive]]
+     + [[Blowgun]]
      + [[Boomerang]]
-     + [[Nest Of Bees]]
-   + Planned
-     + [[Blunderbuss]]
+     + [[Firerod]]
      + [[Javelin]]
      + [[Knife]]
+
+     + [[Battle Axe]]
+     + [[Nest Of Bees]]
+     + [[Blunderbuss]]
      + [[Lance]]
      + [[Musket]]
      + [[Rapier]]
      + [[Sabre]]
-   + Ideas
      + [[Mortar]]
  + Pitch
    + [[Pitch Effect]]
