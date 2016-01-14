@@ -6,14 +6,16 @@
      + [[Firerod]]
      + [[Javelin]]
      + [[Knife]]
-
+   + [[Medieval]]
      + [[Battle Axe]]
+     + [[Sabre]]
+   + [[Gunpowder]]
      + [[Nest Of Bees]]
+   + [[Rest]]
      + [[Blunderbuss]]
      + [[Lance]]
      + [[Musket]]
      + [[Rapier]]
-     + [[Sabre]]
      + [[Mortar]]
  + Pitch
    + [[Pitch Effect]]
