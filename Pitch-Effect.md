@@ -1,0 +1,1 @@
+As long as the Pitch effect is on an entity, the entity gets extra damage for all fire damage received, fire effects will not wear off and whenever the entity is near a fire source, it will catch fire.
