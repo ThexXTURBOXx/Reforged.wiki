@@ -13,6 +13,8 @@ Welcome to the Reforged wiki!
 
 + [[Boomerang]]
 + [[Nest of Bees]]
++ [[Musket]]
++ [[Javelin]]
 
 ## Planned
 (design ideas and/or textures exist)
@@ -20,9 +22,7 @@ Welcome to the Reforged wiki!
 + [[Sabre]]
 + [[Lance]]
 + [[Rapier]]
-+ [[Musket]]
 + [[Blunderbuss]]
-+ [[Javelin]]
 + [[Knife]]
 
 ## Ideas
