@@ -1,6 +1,6 @@
  + [[Home]]
  + [[Downloads]]
- + Items
+ + Ages
    + [[Primitive]]
      + [[Blowgun]]
      + [[Boomerang]]
@@ -10,18 +10,11 @@
    + [[Medieval]]
      + [[Battle Axe]]
      + [[Sabre]]
+     + [[Holy Cross]]
+     + [[Lance]]
+     + [[Rapier]]
    + [[Gunpowder]]
      + [[Nest Of Bees]]
-   + [[Crowd Control]]
-   + [[Siege]]
-   + [[Cavalry]]
-   + Rest
      + [[Blunderbuss]]
-     + [[Lance]]
      + [[Musket]]
-     + [[Rapier]]
      + [[Mortar]]
- + Pitch
-   + [[Pitch Effect]]
-   + [[Pitch Block]]
-   + [[Pitch Bomb]]
