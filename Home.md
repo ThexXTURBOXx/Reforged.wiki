@@ -15,6 +15,7 @@ Welcome to the Reforged wiki!
 + [[Nest of Bees]]
 + [[Musket]]
 + [[Javelin]]
++ [[Holy Cross]]
 
 ## Planned
 (design ideas and/or textures exist)
@@ -24,6 +25,7 @@ Welcome to the Reforged wiki!
 + [[Rapier]]
 + [[Blunderbuss]]
 + [[Knife]]
++ [[Ceremonial Dagger]]
 
 ## Ideas
 (basically whatever comes to mind...might get done...eventually)
