@@ -18,3 +18,6 @@
      + [[Blunderbuss]]
      + [[Musket]]
      + [[Mortar]]
+ + [[Other]]
+     + [[Mod Integration]]
+     + [Bug Reports](https://github.com/TheOnlySilverClaw/Reforged/issues)
