@@ -31,3 +31,4 @@ The Stone Boomerang does some damage and throws further. <br>
 The Iron Boomerang does nice damage, has a little chance to crit and throws further. <br>
 The Golden Boomerang is like the Iron Boomerang, but throws further. <br>
 The Diamond Boomerang does very good damage, crits with a decent chance and throws furthest of all Boomerangs. <br>
+Copper Boomerang ![Copper Boomerang Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/copper_boomerang.png) <br>
