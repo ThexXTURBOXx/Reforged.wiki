@@ -4,7 +4,7 @@
 
 + Age: [[Medieval]]
 + Roles: [[Melee]]
-+ Texture (Iron): ![Sabre Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/iron_sabre.png)
++ Texture (Iron): ![Sabre Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/iron_saber.png)
 + Melee damage: 
 
 ## Special
