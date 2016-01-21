@@ -20,4 +20,5 @@
      + [[Mortar]]
  + [[Other]]
      + [[Mod Integration]]
+     + [[Materials]]
      + [Bug Reports](https://github.com/TheOnlySilverClaw/Reforged/issues)
