@@ -1,5 +1,5 @@
  + [[Home]]
- + [[Downloads]]
+ + [Downloads](https://github.com/TheOnlySilverClaw/Reforged/releases)
  + Ages
    + [[Primitive]]
      + [[Blowgun]]
