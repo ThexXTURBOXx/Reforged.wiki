@@ -7,11 +7,11 @@ Welcome to the Reforged wiki!
 
 + [[Firerod]]
 + [[Battle Axe]]
++ [[Boomerang]]
 
 ## WIP
 (codes are being written)
 
-+ [[Boomerang]]
 + [[Nest of Bees]]
 + [[Musket]]
 + [[Javelin]]
