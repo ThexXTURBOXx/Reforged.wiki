@@ -21,4 +21,5 @@
  + [[Other]]
      + [[Mod Integration]]
      + [[Materials]]
+     + [[Credits]]
      + [Bug Reports](https://github.com/TheOnlySilverClaw/Reforged/issues)
