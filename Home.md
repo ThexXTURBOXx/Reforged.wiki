@@ -8,13 +8,13 @@ Welcome to the Reforged wiki!
 + [[Firerod]]
 + [[Battle Axe]]
 + [[Boomerang]]
++ [[Javelin]]
 
 ## WIP
 (codes are being written)
 
 + [[Nest of Bees]]
 + [[Musket]]
-+ [[Javelin]]
 + [[Holy Cross]]
 
 ## Planned
