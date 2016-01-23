@@ -4,7 +4,7 @@
 
 + Age: [[Primitive]]
 + Roles: [[Hunting]]
-+ Texture: ![Firerod Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/blowgun.png)
++ Texture: ![Blowgun Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/blowgun.png)
 
 ## Special
 
