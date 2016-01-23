@@ -16,10 +16,8 @@ When activated, the Blowgun shoots a [[Dart]] in the direction the player is loo
 
 ## Advice
 
-Like most primitive weapons, the firerod is most useful in the early stage of the game.
-It is a relatively cheap hunter's weapon and can be used to kill and immediately cook animals.
-
-*We highly discourage using firerods in close combat with zombies!*
+Like most primitive weapons, the Blowgun is most useful in the early stage of the game.
+Use Darts with special effects for better PvP.
 
 ## Future Thoughts
 
