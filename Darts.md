@@ -4,19 +4,18 @@
 
 + Age: [[Primitive]]
 + Roles: [[Hunting]]
-+ Texture: ![Normal Dart Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/dart_normal.png)
 + Damage: Differs
 
 ## Special
 
 A Dart can be fired using a [[Blowgun]]. There are many different Darts with many different effects on it.
 Those different Darts can be found:
- + Normal Dart: No special effect. Just a dart...
- + Poisonous Dart: When it hits an entity, it will poison him (Doesn't allow killing with the effect).
- + Dart of Force: When it hits an entity, it will make him stronger.
- + Dart of Slowness: When it hits an entity, it will slow him.
- + Dart of Hunger: When it hits an entity, it will make him hungry.
- + Dart of the Wither: When it hits an entity, it will poison him with the Wither-effect (Allows killing with the effect).
+ + ![Normal Dart Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/dart_normal.png) Normal Dart: No special effect. Just a dart...
+ + ![Poisonous Dart Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/dart_poison.png) Poisonous Dart: When it hits an entity, it will poison him (Doesn't allow killing with the effect).
+ + ![Dart of the Poison Arrow Frog Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/dart_poison_strong.png) Dart of the Poison Arrow Frog: When it hits an entity, it will poison him stronger (Doesn't allow killing with the effect).
+ + ![Slowness Dart Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/dart_slowness.png) Dart of Slowness: When it hits an entity, it will slow him.
+ + ![Hunger Dart Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/dart_hunger.png) Dart of Hunger: When it hits an entity, it will make him hungry.
+ + ![Wither Dart Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/dart_wither.png) Dart of the Wither: When it hits an entity, it will poison him with the Wither-effect (Allows killing with the effect).
 
 ## Crafting
 
