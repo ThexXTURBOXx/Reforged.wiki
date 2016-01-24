@@ -16,6 +16,8 @@ Welcome to the Reforged wiki!
 + [[Nest of Bees]]
 + [[Musket]]
 + [[Holy Cross]]
++ [[Blowgun]]
++ [[Darts]]
 
 ## Planned
 (design ideas and/or textures exist)
