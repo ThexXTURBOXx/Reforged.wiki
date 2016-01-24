@@ -33,7 +33,7 @@ Welcome to the Reforged wiki!
 (basically whatever comes to mind...might get done...eventually)
 
 + [[Mortar]]
-+ [Spreadsheet](https://docs.google.com/spreadsheets/d/1Tp0p0TXWaR0-l9x9-KPdCb-kJDgelJKXZD5nAzbrM_A/edit#gid=0)
++ Put your own ideas here: [Spreadsheet](https://docs.google.com/spreadsheets/d/1Tp0p0TXWaR0-l9x9-KPdCb-kJDgelJKXZD5nAzbrM_A/edit#gid=0)
 
 ### Pitch
 
