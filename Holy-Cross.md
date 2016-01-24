@@ -4,7 +4,7 @@
 
 + Age: [[Medieval]]
 + Roles: [[Crowd Control]]
-+ Texture (Golden Holy Cross): ![Golden Holy Cross](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/golden_holy_cross.png)
++ Texture (Golden Holy Cross): ![Golden Holy Cross](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/holy_cross.png)
 + Melee damage: 2
 
 ## Special
