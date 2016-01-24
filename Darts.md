@@ -4,7 +4,7 @@
 
 + Age: [[Primitive]]
 + Roles: [[Hunting]]
-+ Textures: (look at [Special](http://))
++ Textures: (look at [Special](https://github.com/TheOnlySilverClaw/Reforged/wiki/Darts#special))
 + Damage: Differs
 
 ## Special
