@@ -4,6 +4,7 @@
 
 + Age: [[Primitive]]
 + Roles: [[Hunting]]
++ Textures: (look at [Special](http://))
 + Damage: Differs
 
 ## Special
