@@ -13,7 +13,7 @@
 
 ## Special
 
-When right clicked in hand, you will throw a Boomerang. When the development of this mod is more advanced than now, the Boomerang will fly back to you. The mod is open-source, so when you want, create a pull request.
+When right clicked in hand, you will throw a Boomerang. It will fly back to you and will damage entites which get hit by it. There is an option in the config of this mod called Auto-collect. This specifies the range, the Boomerang should get autocollected by the player when it hits the ground and not the player. When the Boomerang breaks and you collect it (autocollect or impact), you will get a little bit damage. The Boomerang will not break, when it hits other entities.
 
 ## Crafting
 
