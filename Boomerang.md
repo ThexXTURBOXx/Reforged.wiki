@@ -9,11 +9,11 @@
 + Texture (Iron): ![Iron Boomerang Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/iron_boomerang.png)
 + Texture (Gold): ![Golden Boomerang Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/golden_boomerang.png)
 + Texture (Diamond): ![Diamond Boomerang Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/diamond_boomerang.png)
-+ Melee damage: different (still WIP)
++ Melee damage: different
 
 ## Special
 
-When right clicked in hand, you will throw a Boomerang. It will fly back to you and will damage entites which get hit by it. There is an option in the config of this mod called Auto-collect. This specifies the range, the Boomerang should get autocollected by the player when it hits the ground and not the player. When the Boomerang breaks and you collect it (autocollect or impact), you will get a little bit damage. The Boomerang will not break, when it hits other entities.
+When right clicked in hand, you will throw a Boomerang. It will fly back to you and will damage entites which get hit by it. There is an option in the config of this mod called Auto-collect. This specifies the range, the Boomerang should get autocollected by the player when it hits the ground and not the player. When the Boomerang breaks and you collect it (autocollect or impact), you will get a little bit damage.
 
 ## Crafting
 
