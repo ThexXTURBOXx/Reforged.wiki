@@ -18,15 +18,15 @@ Welcome to the Reforged wiki!
 + [[Holy Cross]]
 + [[Blowgun]]
 + [[Darts]]
++ [[Blunderbuss]]
++ [[Knife]]
++ [[Sabre]]
 
 ## Planned
 (design ideas and/or textures exist)
 
-+ [[Sabre]]
 + [[Lance]]
 + [[Rapier]]
-+ [[Blunderbuss]]
-+ [[Knife]]
 + [[Ceremonial Dagger]]
 
 ## Ideas
