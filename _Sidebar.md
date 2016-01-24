@@ -19,7 +19,7 @@
      + [[Mortar]]
      + [[Musket]]
      + [[Nest Of Bees]]
- + [[Other]]
+ + Other
      + [[Mod Integration]]
      + [[Materials]]
      + [[Credits]]
