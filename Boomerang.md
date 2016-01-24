@@ -3,7 +3,7 @@
 ## General
 
 + Age: [[Primitive]]
-+ Roles: [[Crowd Control]], [[Siege]]
++ Roles: [[Crowd Control]]
 + Texture (Wooden): ![Wooden Boomerang Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/wooden_boomerang.png)
 + Texture (Stone): ![Stone Boomerang Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/stone_boomerang.png)
 + Texture (Iron): ![Iron Boomerang Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/iron_boomerang.png)
@@ -21,8 +21,7 @@ When right clicked in hand, you will throw a Boomerang. It will fly back to you 
 
 ## Advice
 
-This weapon is still WIP, so don't use it until it's finished (It will break your world!). <br>
-The Boomerang won't break! It comes back to you, when thrown. It has a good amount of damage. Depending on what Boomerang you take, the damage will be higher or lower. <br>
+The Boomerang comes back to you, when thrown. It has a good amount of damage. Depending on what Boomerang you take, the damage will be higher or lower. <br>
 
 ## Future Thoughts
 
