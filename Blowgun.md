@@ -8,7 +8,7 @@
 
 ## Special
 
-When activated, the Blowgun shoots a [Dart](#Darts) in the direction the player is looking. The Dart can be a normal Dart or a Dart with special effects on it.
+When activated, the Blowgun shoots a [Dart](#darts) in the direction the player is looking. The Dart can be a normal Dart or a Dart with special effects on it.
 
 ## Crafting
 
