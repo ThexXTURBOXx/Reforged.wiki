@@ -19,19 +19,19 @@ When right clicked in hand, you will throw a Boomerang. It will fly back to you 
 
 The Boomerangs are crafted out of 3 Sticks and 2 times the Material they consist of:
 
-Wooden Boomerang:
+Wooden Boomerang:<br>
 ![Wooden Boomerang Crafting Recipe](http://i.imgur.com/fyrrG0q.png)
 
-Stone Boomerang:
+Stone Boomerang:<br>
 ![Stone Boomerang Crafting Recipe](http://i.imgur.com/4OZh0su.png)
 
-Iron Boomerang:
+Iron Boomerang:<br>
 ![Iron Boomerang Crafting Recipe](http://i.imgur.com/G28kSlY.png)
 
-Golden Boomerang:
+Golden Boomerang:<br>
 ![Golden Boomerang Crafting Recipe](http://i.imgur.com/VVmkvbN.png)
 
-Diamond Boomerang:
+Diamond Boomerang:<br>
 ![Diamond Boomerang Crafting Recipe](http://i.imgur.com/uAyYVhn.png)
 
 
