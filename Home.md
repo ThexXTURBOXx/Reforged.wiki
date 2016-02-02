@@ -13,13 +13,14 @@ Welcome to the Reforged wiki!
 + [[Holy Cross]]
 + [[Blowgun]]
 + [[Sabre]]
++ [[Knife]]
++ [[Katana]]
 
 ## WIP
 (codes are being written)
 
 + [[Nest of Bees]]
 + [[Blunderbuss]]
-+ [[Knife]]
 
 ## Planned
 (design ideas and/or textures exist)
