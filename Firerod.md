@@ -25,3 +25,7 @@ Like most primitive weapons, the firerod is most useful in the early stage of th
 It is a relatively cheap hunter's weapon and can be used to kill and immediately cook animals.
 
 *We highly discourage using firerods in close combat with zombies!*
+
+## Future Thoughts
+
+Maybe Pitch.
