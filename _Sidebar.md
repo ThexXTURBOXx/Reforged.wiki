@@ -8,6 +8,7 @@
      + [[Darts]]
      + [[Firerod]]
      + [[Javelin]]
+     + [[Katana]]
      + [[Knife]]
    + [[Medieval]]
      + [[Battle Axe]]
