@@ -13,7 +13,7 @@ When activated, the Blowgun shoots a [Dart](http://github.com/TheOnlySilverClaw/
 
 ## Crafting
 
-The Blowgun is crafted out of 4 Paper and 4 String:
+The Blowgun is crafted out of 4 Paper and 4 String:<br>
 ![Blowgun Crafting Recipe](http://i.imgur.com/Tjg4uAX.png)
 
 ## Enchantments
