@@ -20,6 +20,15 @@ Those different Darts can be found:
 
 ## Crafting
 
+The Normal Dart is crafted out of 2 feathers, 1 flint and 2 sticks:<br>
+![Normal Dart Crafting Recipe](http://i.imgur.com/asyvBob.png)
+
+Every other Dart is crafted out of the Normal Dart and a potion, which has the same effect as the Dart (Use NEI to see the exact recipes):<br>
+![Other Dart Crafting Recipe](http://i.imgur.com/9B0rSmT.png)
+
+But the Dart of the Poison Arrow Frog can be crafted out of the Poison Arrow and a Poison I Potion, too:<br>
+![DotPAF Crafting Recipe](http://i.imgur.com/HNt4fEf.png)
+
 ## Enchantments
 
 ## Advice
