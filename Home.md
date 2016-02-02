@@ -9,18 +9,17 @@ Welcome to the Reforged wiki!
 + [[Battle Axe]]
 + [[Boomerang]]
 + [[Javelin]]
++ [[Musket]]
++ [[Holy Cross]]
++ [[Blowgun]]
++ [[Sabre]]
 
 ## WIP
 (codes are being written)
 
 + [[Nest of Bees]]
-+ [[Musket]]
-+ [[Holy Cross]]
-+ [[Blowgun]]
-+ [[Darts]]
 + [[Blunderbuss]]
 + [[Knife]]
-+ [[Sabre]]
 
 ## Planned
 (design ideas and/or textures exist)
