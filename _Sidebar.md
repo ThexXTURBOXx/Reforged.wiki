@@ -5,7 +5,6 @@
    + [[Primitive]]
      + [[Blowgun]]
      + [[Boomerang]]
-     + [[Darts]]
      + [[Firerod]]
      + [[Javelin]]
      + [[Knife]]
