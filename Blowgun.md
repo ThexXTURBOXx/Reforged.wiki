@@ -8,7 +8,8 @@
 
 ## Special
 
-When activated, the Blowgun shoots a [[Dart]] in the direction the player is looking. The Dart can be a normal Dart or a Dart with special effects on it.
+When activated, the Blowgun shoots a [Dart](http://github.com/TheOnlySilverClaw/Reforged/wiki/Dart)
+ in the direction the player is looking. The Dart can be a normal Dart or a Dart with special effects on it.
 
 ## Crafting
 
