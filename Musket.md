@@ -27,4 +27,4 @@ Like other Gunpowder-Weapons, the Musket is pretty effective, but shouldn't be u
 
 ## Future Thoughts
 
-*Fixes*
+*Improvements* like fixing the ReloadOverlay-method, which affects the Musket, [[Blunderbuss]] and [[Nest Of Bees]]
