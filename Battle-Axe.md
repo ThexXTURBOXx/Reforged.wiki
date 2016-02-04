@@ -31,7 +31,7 @@ Iron Battleaxe:<br>
 ![Iron Battleaxe Crafting Recipe](http://i.imgur.com/zyIA5tE.png)
 
 Golden Battleaxe:<br>
-![Golden Battleaxe Crafting Recipe](http://i.imgur.com/PREaHUK.png
+![Golden Battleaxe Crafting Recipe](http://i.imgur.com/PREaHUK.png)
 
 Diamond Battleaxe:<br>
 ![Diamond Battleaxe Crafting Recipe](http://i.imgur.com/cDlGRYe.png)
