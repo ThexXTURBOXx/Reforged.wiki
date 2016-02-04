@@ -8,4 +8,4 @@ Most of them have pretty unique abilities which might still be useful later in t
 + [[Javelin]] - When you do not want to get *that* close to action.
 + [[Blowgun]] - Silent and deadly.
 + [[Knife]] - Stab, stab, slice, throw.
-+ [Darts](Blowgun#Darts) - Not only for a Dartboard
++ [Darts](Blowgun#darts) - Not only for a Dartboard
