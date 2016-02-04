@@ -42,7 +42,3 @@ Diamond Battleaxe:<br>
 ## Advice
 
 The battleaxe is a solid choice when you have resources to spare to speed up woodcutting or when you only occasionally need wood and want to have a weapon ready at all times. It is more powerful than an axe or a sword, but also more expensive than both.
-
-## Future Thoughts
-
-Copper Battleaxe ![Copper Battleaxe Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/copper_battleaxe.png) <br>
