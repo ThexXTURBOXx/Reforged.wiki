@@ -19,6 +19,36 @@ Currently there are 5 different variants of the Musket, they have a Bayonet and 
 
 ## Crafting
 
+The Blunderbuss is crafted out of 1 Gun Stock and 1 Blunderbuss Barrel. The Gun Stock is crafted out of 2 Sticks and 1 Wood Plank. The Blunderbuss Barrel is crafted out of 4 Iron Ingots and 1 Flint and Steel. The Blunderbuss Shots are crafted out og 1 Gravel, 1 Gunpowder and 1 Paper, but you will get 8 of them:
+
+Musket:<br>
+![Musket Crafting Recipe](http://i.imgur.com/hQCCtye.png)
+
+Gun Stock:<br>
+![Gun Stock Crafting Recipe](http://i.imgur.com/DsxJdiW.png)
+
+Musket Barrel:<br>
+![Musket Barrel Crafting Recipe](http://i.imgur.com/gqmJVXe.png)
+
+Musket Ball:<br>
+![Musket Ball Crafting Recipe](http://i.imgur.com/HE0M0rh.png)
+
+Wooden Musket:<br>
+![Wooden Musket Crafting Recipe](http://i.imgur.com/V9jkFJm.png)
+
+Stone Musket:<br>
+![Stone Musket Crafting Recipe](http://i.imgur.com/H8p6clR.png)
+
+Iron Musket:<br>
+![Iron Musket Crafting Recipe](http://i.imgur.com/eiZhRPR.png)
+
+Golden Musket:<br>
+![Golden Musket Crafting Recipe](http://i.imgur.com/9IORoGB.png)
+
+Diamond Musket:<br>
+![Diamond Musket Crafting Recipe](http://i.imgur.com/6NTjF0Q.png)
+
+
 ## Enchantments
 
 ## Advice
