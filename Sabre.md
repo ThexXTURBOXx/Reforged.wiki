@@ -28,7 +28,7 @@ Stone Sabre:<br>
 ![Stone Sabre Crafting Recipe](http://i.imgur.com/ziMtU33.png)
 
 Iron Sabre:<br>
-![Iron Sabre Crafting Recipe](http://i.imgur.com/G28kSlY.png)
+![Iron Sabre Crafting Recipe](http://i.imgur.com/UJ1PT1s.png)
 
 Golden Sabre:<br>
 ![Golden Sabre Crafting Recipe](http://i.imgur.com/wjL3z1f.png)
