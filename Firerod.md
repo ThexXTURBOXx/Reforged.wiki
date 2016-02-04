@@ -18,8 +18,8 @@ A firerod always breaks on use.
 ## Crafting
 
 The Firerod is crafted out of 2 sticks and 1 Coal or Charcoal:<br>
-![Firerod Crafting Recipe Coal](http://imgur.com/xLHEABH)<br><br>
-![Firerod Crafting Recipe Charcoal](http://imgur.com/kCEfWQ0)
+![Firerod Crafting Recipe Coal](http://imgur.com/xLHEABH.png)<br><br>
+![Firerod Crafting Recipe Charcoal](http://imgur.com/kCEfWQ0.png)
 
 ## Enchantments
 
