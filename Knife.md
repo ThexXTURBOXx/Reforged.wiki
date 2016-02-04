@@ -13,9 +13,26 @@
 
 ## Special
 
-Nothing for now
+When you attack an Entity, which doesn't see you (Invisibility potions doesn't trigger that Special effect), it will do more damage to him.
 
 ## Crafting
+
+The Knifes are crafted out of 1 Stick and 1 time the Material they consist of:
+
+Wooden Knife:<br>
+![Wooden Knife Crafting Recipe](http://i.imgur.com/NeFo8KW.png)
+
+Stone Knife:<br>
+![Stone Knife Crafting Recipe](http://i.imgur.com/WWILw1o.png)
+
+Iron Knife:<br>
+![Iron Knife Crafting Recipe](http://imgur.com/QI8mWjh.png)
+
+Golden Knife:<br>
+![Golden Knife Crafting Recipe](http://imgur.com/QqxYYh1.png)
+
+Diamond Knife:<br>
+![Diamond Knife Crafting Recipe](http://imgur.com/lF3WfRB.png)
 
 ## Enchantments
 
