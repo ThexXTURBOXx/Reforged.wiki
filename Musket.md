@@ -17,9 +17,11 @@ Currently there are 5 different variants of the Musket, they have a Bayonet and 
 + ![Golden Musket Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/golden_musket.png)
 + ![Diamond Musket Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/diamond_musket.png)
 
++ Musket Ball Texture:![Musket Ball Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/musket_bullet.png)
+
 ## Crafting
 
-The Blunderbuss is crafted out of 1 Gun Stock and 1 Blunderbuss Barrel. The Gun Stock is crafted out of 2 Sticks and 1 Wood Plank. The Blunderbuss Barrel is crafted out of 4 Iron Ingots and 1 Flint and Steel. The Blunderbuss Shots are crafted out og 1 Gravel, 1 Gunpowder and 1 Paper, but you will get 8 of them:
+The Musket is crafted out of 1 Gun Stock and 1 Musket Barrel. The Gun Stock is crafted out of 2 Sticks and 1 Wood Plank. The Musket Barrel is crafted out of 3 Iron Ingots and 1 Flint and Steel. The Musket Balls are crafted out of 1 Iron Ingot, 1 Gunpowder and 1 Paper, but you will get 8 of them:
 
 Musket:<br>
 ![Musket Crafting Recipe](http://i.imgur.com/hQCCtye.png)
