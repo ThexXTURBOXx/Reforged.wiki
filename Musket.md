@@ -10,7 +10,7 @@
 ## Special
 
 When activated, the Musket shoots a Musket Ball in the direction the player is looking.
-Currently there are 5 different variants of the Musket:
+Currently there are 5 different variants of the Musket, they have a Bayonet and have better melee damage:
 + ![Wooden Musket Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/wooden_musket.png)
 + ![Stone Musket Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/stone_musket.png)
 + ![Iron Musket Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/iron_musket.png)
@@ -23,7 +23,7 @@ Currently there are 5 different variants of the Musket:
 
 ## Advice
 
-Like other Gunpowder-Weapons, the Musket is pretty effective, but shouldn't be used in melee fights.
+Like other Gunpowder-Weapons, the Musket is pretty effective, but shouldn't be used in melee fights, if they don't have a Bayonet.
 
 ## Future Thoughts
 
