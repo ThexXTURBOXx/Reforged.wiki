@@ -20,7 +20,7 @@
 The Katanas are crafted out of 1 Stick and 2 times the Material they consist of:
 
 Wooden Katana:<br>
-![Wooden Katana Crafting Recipe]http://i.imgur.com/5lVbQlg.png)
+![Wooden Katana Crafting Recipe](http://i.imgur.com/5lVbQlg.png)
 
 Stone Katana:<br>
 ![Stone Katana Crafting Recipe](http://i.imgur.com/y1fG4Bg.png)
