@@ -30,15 +30,18 @@ If you want to download our mod, do that on [GitHub](http://github.com/TheOnlySi
 + [[Lance]]
 + [[Rapier]]
 + [[Ceremonial Dagger]]
++ [[Mortar]]
++ [[Crossbow]]
++ [[Cannon]]
++ [[Halberd]]
++ [[Spear]]
++ [[Holy Cross]](Golden)
 
 ## Ideas
 (basically whatever comes to mind...might get done...eventually)
 
-+ [[Mortar]]
-+ Put your own ideas here: [Spreadsheet](https://docs.google.com/spreadsheets/d/1Tp0p0TXWaR0-l9x9-KPdCb-kJDgelJKXZD5nAzbrM_A/edit#gid=0)
-
-### Pitch
-
-+ [[Pitch Effect]]
-+ [[Pitch Block]]
++ [[Siege Crossbow]]
 + [[Pitch Bomb]]
++ [[Caltrops]]
+
++ Put your own ideas here: [Spreadsheet](https://docs.google.com/spreadsheets/d/1Tp0p0TXWaR0-l9x9-KPdCb-kJDgelJKXZD5nAzbrM_A/edit#gid=0)
