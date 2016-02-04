@@ -13,6 +13,15 @@ Once triggered, the Nest of Bees fires 32 arrows in fast succession and covers a
 
 ## Crafting
 
+The Nest Of Bees is crafted out of 7 Leather, 1 Wood Plank and 1 String. It can be loaded by crafting it together with an Arrow Bundle:
+
+Nest Of Bees:<br>
+![Nest Of Bees Crafting Recipe](http://i.imgur.com/4U75IKD.png)
+
+Arrow Bundle:<br>
+![Arrow Bundle Crafting Recipe](http://i.imgur.com/xo2KX0x.png)
+
+
 ## Enchantments
 
 ## Advice
