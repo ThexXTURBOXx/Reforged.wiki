@@ -8,8 +8,9 @@
 
 ## Special
 
-Whenever the crossbow hits and armoured target, there is a 30% chance to ignore the targets armour, otherwise the armour will get double damage.
-Optionally, the crossbow will do less damage in rain.
+The crossbow does a little more damage than a bow, but takes a while to reload.
+Whenever the crossbow hits an armoured target, there is a 30% chance to ignore the target's armour, otherwise the armour will get double damage.
+Optionally, the crossbow will do less and damage after being used in rain.
 
 ## Crafting
 
