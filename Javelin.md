@@ -15,6 +15,9 @@ After hitting the ground, Javelins have a chance to break, otherwise they can be
 
 ## Crafting
 
+The Javlin is crafted out of 2 sticks and 1 flint:<br>
+![Javelin Crafting Recipe](http://imgur.com/2GcENkf.png)
+
 ## Enchantments
 
 ## Advice
