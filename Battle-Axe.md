@@ -19,6 +19,24 @@ Apart from that, it can chop wood faster than a normal axe, but takes more damag
 
 ## Crafting
 
+The Battleaxes are crafted out of 2 Sticks and 5 times the Material they consist of:
+
+Wooden Battleaxe:<br>
+![Wooden Battleaxe Crafting Recipe](http://i.imgur.com/vj1Yd65.png)
+
+Stone Battleaxe:<br>
+![Stone Battleaxe Crafting Recipe](http://i.imgur.com/ypZVBtp.png)
+
+Iron Battleaxe:<br>
+![Iron Battleaxe Crafting Recipe](http://i.imgur.com/zyIA5tE.png)
+
+Golden Battleaxe:<br>
+![Golden Battleaxe Crafting Recipe](http://i.imgur.com/PREaHUK.png
+
+Diamond Battleaxe:<br>
+![Diamond Battleaxe Crafting Recipe](http://i.imgur.com/cDlGRYe.png)
+
+
 ## Enchantments
 
 ## Advice
