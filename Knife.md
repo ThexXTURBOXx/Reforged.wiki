@@ -38,4 +38,4 @@ Diamond Knife:<br>
 
 ## Advice
 
-Like most primitive weapons, the Knives are most useful in the early stage of the game.
+Like most primitive weapons, Knives are most useful in the early stage of the game.
