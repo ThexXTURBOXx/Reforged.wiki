@@ -1,5 +1,7 @@
 Welcome to the Reforged wiki!
 
+If you want to download our mod, do that on [GitHub](http://github.com/TheOnlySilverClaw/Reforged/releases) or [CurseForge](http://minecraft.curseforge.com/projects/reforged-balkons-weapons-1-8).
+
 # Status of Weapons
 
 ## Finished
