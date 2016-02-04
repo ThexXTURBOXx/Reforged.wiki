@@ -55,8 +55,5 @@ Diamond Musket:<br>
 
 ## Advice
 
-Like other Gunpowder-Weapons, the Musket is pretty effective, but shouldn't be used in melee fights, if they don't have a Bayonet.
-
-## Future Thoughts
-
-*Improvements* like fixing the ReloadOverlay-method, which affects the Musket, [[Blunderbuss]] and [[Nest Of Bees]]
+The musket is a pretty powerful weapon, but ammunition is relatively expensive and reloading takes some time.
+It make sense to attach a bayonet, so you can defend yourself properly in close combat.
