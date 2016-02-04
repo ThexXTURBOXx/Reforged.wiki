@@ -13,6 +13,18 @@ When activated, the Blunderbuss shoots (currently) 10 Blunderbuss Shots ![Blunde
 
 ## Crafting
 
+The Blunderbuss is crafted out of 1 Gun Stock and 1 Blunderbuss Barrel. The Gun Stock is crafted out of 2 Sticks and 1 Wood Plank. The Blunderbuss Barrel is crafted out of 4 Iron Ingots and 1 Flint and Steel:
+
+Blunderbuss:<br>
+![Blunderbuss Crafting Recipe](http://i.imgur.com/6pVh6pt.png)
+
+Gun Stock:<br>
+![Gun Stock Crafting Recipe](http://i.imgur.com/DsxJdiW.png)
+
+Blunderbuss Barrel:<br>
+![Blunderbuss Barrel Crafting Recipe](http://i.imgur.com/rmeJg45.png)
+
+
 ## Enchantments
 
 ## Advice
