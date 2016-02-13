@@ -17,15 +17,15 @@ If you want to download our mod, do that on [GitHub](http://github.com/TheOnlySi
 + [[Sabre]]
 + [[Knife]]
 + [[Katana]]
++ [[Blunderbuss]]
 
 ## WIP
 (codes are being written)
 
-+ [[Nest of Bees]]
-+ [[Blunderbuss]]
++ [[Nest of Bees]] (Is already released, but unstable... Should be fixed **no later than 0.7**!)
 
 ## Planned
-(design ideas and/or textures exist)
+(design ideas and/or textures exist, *maybe* release in 0.7)
 
 + [[Lance]]
 + [[Rapier]]
