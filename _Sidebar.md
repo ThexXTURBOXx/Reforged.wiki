@@ -12,6 +12,7 @@
      + [[Battle Axe]]
      + [[Holy Cross]]
      + [[Katana]]
+     + [[Kris]]
      + [[Lance]]
      + [[Rapier]]
      + [[Sabre]]
