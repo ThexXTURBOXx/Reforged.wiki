@@ -4,11 +4,11 @@
 
 + Age: [[Primitive]]
 + Roles: [[Hunting]], [[Melee]]
-+ Texture (Wooden): ![Wooden Knife Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/wooden_knife.png)
-+ Texture (Stone): ![Stone Knife Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/stone_knife.png)
-+ Texture (Iron): ![Iron Knife Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/iron_knife.png)
-+ Texture (Golden): ![Golden Knife Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/golden_knife.png)
-+ Texture (Diamond): ![Diamond Knife Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/diamond_knife.png)
++ Texture (Wooden): ![Wooden Knife Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/knife_wood.png)
++ Texture (Stone): ![Stone Knife Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/knife_stone.png)
++ Texture (Iron): ![Iron Knife Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/knife_iron.png)
++ Texture (Golden): ![Golden Knife Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/knife_gold.png)
++ Texture (Diamond): ![Diamond Knife Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/knife_diamond.png)
 + Melee damage: Differs
 
 ## Special
