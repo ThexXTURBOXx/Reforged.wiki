@@ -4,11 +4,11 @@
 
 + Age: [[Medieval]]
 + Roles: [[Melee]]
-+ Texture (Wooden): ![Sabre Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/wooden_katana.png)
-+ Texture (Stone): ![Sabre Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/stone_katana.png)
-+ Texture (Iron): ![Sabre Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/iron_katana.png)
-+ Texture (Golden): ![Sabre Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/golden_katana.png)
-+ Texture (Diamond): ![Sabre Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/diamond_katana.png)
++ Texture (Wooden): ![Katana Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/katana_wood.png)
++ Texture (Stone): ![Katana Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/katana_stone.png)
++ Texture (Iron): ![Katana Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/katana_stone.png)
++ Texture (Golden): ![Katana Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/katana_gold.png)
++ Texture (Diamond): ![Katana Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/katana_diamond.png)
 + Melee damage: 
 
 ## Special
