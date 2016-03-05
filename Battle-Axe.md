@@ -4,11 +4,11 @@
 
 + Age: [[Medieval]]
 + Roles: [[Melee]], [[Tool]]
-+ Texture (Wooden): ![Wooden Boomerang Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/wooden_battleaxe.png)
-+ Texture (Stone): ![Stone Boomerang Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/stone_battleaxe.png)
-+ Texture (Iron): ![Iron Boomerang Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/iron_battleaxe.png)
-+ Texture (Gold): ![Golden Boomerang Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/gold_battleaxe.png)
-+ Texture (Diamond): ![Diamond Boomerang Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/diamond_battleaxe.png)
++ Texture (Wooden): ![Wooden Battleaxe Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/battleaxe_wood.png)
++ Texture (Stone): ![Stone Battleaxe Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/battleaxe_stone.png)
++ Texture (Iron): ![Iron Battleaxe Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/battleaxe_iron.png)
++ Texture (Gold): ![Golden Battleaxe Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/battleaxe_gold.png)
++ Texture (Diamond): ![Diamond Battleaxe Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/battleaxe_diamond.png)
 + Melee damage: 
 
 ## Special
