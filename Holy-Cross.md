@@ -1,11 +1,11 @@
 # Holy Cross
 
+## This is now part of the addon ["Reforged Cross and Grave"](https://github.com/TheOnlySilverClaw/Reforged---Cross-and-Grave)
+
 ## General
 
 + Age: [[Medieval]]
 + Roles: [[Crowd Control]]
-+ Texture (Wooden Holy Cross): ![Wooden Holy Cross](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/holy_cross_wood.png)
-+ Texture (Golden Holy Cross - *unused right now*): ![Golden Holy Cross](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/holy_cross_gold.png)
 + Melee damage: 2
 
 ## Special
