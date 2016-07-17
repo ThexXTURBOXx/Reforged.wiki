@@ -19,11 +19,10 @@ Some Crafting Recipes in this Wiki are out of date. We recommend using [JEI](htt
 + [[Knife]]
 + [[Katana]]
 + [[Blunderbuss]]
++ [[Nest of Bees]]
 
 ## WIP
 (codes are being written)
-
-+ [[Nest of Bees]] (Is already released, but unstable... Should be fixed **no later than 0.7**!)
 
 ## Planned
 (design ideas and/or textures exist, *maybe* release in 0.7)
@@ -36,7 +35,6 @@ Some Crafting Recipes in this Wiki are out of date. We recommend using [JEI](htt
 + [[Cannon]]
 + [[Halberd]]
 + [[Spear]]
-+ [[Holy Cross]](Golden)
 
 ## Ideas
 (basically whatever comes to mind...might get done...eventually)
