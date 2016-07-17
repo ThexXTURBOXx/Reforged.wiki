@@ -10,6 +10,7 @@
 + Texture (Gold): ![Golden Boomerang Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/boomerang_gold.png)
 + Texture (Diamond): ![Diamond Boomerang Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/boomerang_diamond.png)
 + Melee damage: different
++ *Can be enchanted* (See [[#Enchantments]])
 
 ## Special
 
@@ -36,6 +37,10 @@ Diamond Boomerang:<br>
 
 
 ## Enchantments
+
+*Goalseeker I*:
+Craft a Boomerang together with 2 diamonds and 6 gold and get your enchanted Boomerang!
+It will follow your steps now :)
 
 ## Advice
 
