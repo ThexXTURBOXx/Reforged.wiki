@@ -10,7 +10,7 @@
 + Texture (Gold): ![Golden Boomerang Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/boomerang_gold.png)
 + Texture (Diamond): ![Diamond Boomerang Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/boomerang_diamond.png)
 + Melee damage: different
-+ *Can be enchanted* (See [[Boomerang#Enchantments]])
++ *Can be enchanted* (See [Enchantments](Boomerang#enchantments))
 
 ## Special
 
