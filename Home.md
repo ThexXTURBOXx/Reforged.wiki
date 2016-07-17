@@ -6,7 +6,7 @@ Some Crafting Recipes in this Wiki are out of date. We recommend using [JEI](htt
 # Status of Weapons
 
 ## Finished
-(might be tweaked in future)
+### (might be tweaked in future)
 
 + [[Firerod]]
 + [[Battle Axe]]
@@ -22,10 +22,10 @@ Some Crafting Recipes in this Wiki are out of date. We recommend using [JEI](htt
 + [[Nest of Bees]]
 
 ## WIP
-(codes are being written)
+### (codes are being written)
 
 ## Planned
-(design ideas and/or textures exist, *maybe* release in 0.7)
+### (design ideas and/or textures exist, *maybe* release in 0.7)
 
 + [[Lance]]
 + [[Rapier]]
@@ -37,7 +37,7 @@ Some Crafting Recipes in this Wiki are out of date. We recommend using [JEI](htt
 + [[Spear]]
 
 ## Ideas
-(basically whatever comes to mind...might get done...eventually)
+### (basically whatever comes to mind...might get done...eventually)
 
 + [[Siege Crossbow]]
 + [[Pitch Bomb]]
