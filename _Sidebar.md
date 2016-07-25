@@ -23,6 +23,7 @@
      + [[Musket]]
      + [[Nest Of Bees]]
  + Other
+     + [[Useful Utilities]]
      + [[Mod Integration]]
      + [[Materials]]
      + [User Ideas](https://docs.google.com/spreadsheets/d/1Tp0p0TXWaR0-l9x9-KPdCb-kJDgelJKXZD5nAzbrM_A/edit#gid=0)
