@@ -20,6 +20,7 @@ Some Crafting Recipes in this Wiki are out of date. We recommend using [JEI](htt
 + [[Katana]]
 + [[Blunderbuss]]
 + [[Nest of Bees]]
++ [[Pike]]
 
 ## WIP
 ### (codes are being written)
