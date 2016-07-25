@@ -13,7 +13,7 @@
 
 ## Special
 
-When you attack an Entity, which doesn't see you (Invisibility potions doesn't trigger that Special effect), it will do more damage to him.
+When you attack an Entity, which doesn't see you (Invisibility potions don't trigger that Special effect), it will do more damage to him.
 
 ## Crafting
 
