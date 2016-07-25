@@ -24,6 +24,7 @@ Some Crafting Recipes in this Wiki are out of date. We recommend using [JEI](htt
 
 ## WIP
 ### (codes are being written)
+ + [[Mace]]
 
 ## Planned
 ### (design ideas and/or textures exist, *maybe* release in 0.7)
