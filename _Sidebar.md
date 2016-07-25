@@ -8,6 +8,7 @@
      + [[Firerod]]
      + [[Javelin]]
      + [[Knife]]
+     + [[Pike]]
    + [[Medieval]]
      + [[Battle Axe]]
      + [[Holy Cross]]
