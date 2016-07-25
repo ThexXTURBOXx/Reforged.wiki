@@ -23,5 +23,6 @@ Thanks to those awesome people for translations!
  - American English: [Silvercatcher](https://github.com/TheOnlySilverClaw) & [ThexXTURBOXx](https://github.com/ThexXTURBOXx)
  - French: [Silvercatcher](https://github.com/TheOnlySilverClaw)
  - Polish: [CorruptedSlime](https://github.com/CorruptedSlime)
- - Ukrainian: [DenTheUA](https://github.com/DenTheUA)
  - Russian: [DenTheUA](https://github.com/DenTheUA)
+ - Ukrainian: [DenTheUA](https://github.com/DenTheUA)
+ - Latin: [ThexXTURBOXx](https://github.com/ThexXTURBOXx)
