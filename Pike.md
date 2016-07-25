@@ -8,7 +8,7 @@
 + Texture (Stone): ![Pike Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/pike_stone.png)
 + Texture (Iron): ![Pike Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/pike_iron.png)
 + Texture (Golden): ![Pike Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/pike_gold.png)
-+ Texture (Diamond): ![Pike Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/spike_diamond.png)
++ Texture (Diamond): ![Pike Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/pike_diamond.png)
 + Melee damage: 
 
 ## Special
