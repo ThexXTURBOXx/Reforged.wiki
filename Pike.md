@@ -2,7 +2,7 @@
 
 ## General
 
-+ Age: [[Primitive]]
++ Age: [[Medieval]]
 + Roles: [[Melee]]
 + Texture (Wooden): ![Pike Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/pike_wood.png)
 + Texture (Stone): ![Pike Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/pike_stone.png)
