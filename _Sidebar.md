@@ -23,6 +23,7 @@
      + [[Musket]]
      + [[Nest Of Bees]]
  + Other
+     + [[Custom Crafting Recipes]]
      + [[Useful Utilities]]
      + [[Mod Integration]]
      + [[Materials]]
