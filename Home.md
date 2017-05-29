@@ -8,23 +8,26 @@ Some Crafting Recipes in this Wiki are out of date. We recommend using [JEI](htt
 ## Finished
 ### (might be tweaked in future)
 
-+ [[Firerod]]
 + [[Battle Axe]]
-+ [[Boomerang]]
-+ [[Javelin]]
-+ [[Musket]]
-+ [[Holy Cross]]
 + [[Blowgun]]
-+ [[Sabre]]
-+ [[Knife]]
-+ [[Katana]]
 + [[Blunderbuss]]
++ [[Boomerang]]
++ [[Caltrop]]
++ [[Crossbow]]
++ [[Dirk]]
++ [[Dynamite]]
++ [[Firerod]]
++ [[Holy Cross]]
++ [[Javelin]]
++ [[Katana]]
++ [[Keris]]
++ [[Knife]]
++ [[Mace]]
++ [[Musket]]
 + [[Nest of Bees]]
 + [[Pike]]
++ [[Sabre]]
 
-## WIP
-### (codes are being written)
- + [[Mace]]
 
 ## Planned
 ### (design ideas and/or textures exist, *maybe* release in 0.7)
@@ -33,16 +36,8 @@ Some Crafting Recipes in this Wiki are out of date. We recommend using [JEI](htt
 + [[Rapier]]
 + [[Ceremonial Dagger]]
 + [[Mortar]]
-+ [[Crossbow]]
 + [[Cannon]]
 + [[Halberd]]
 + [[Spear]]
-
-## Ideas
-### (basically whatever comes to mind...might get done...eventually)
-
-+ [[Siege Crossbow]]
-+ [[Pitch Bomb]]
-+ [[Caltrops]]
 
 + Put your own ideas here: [Spreadsheet](https://docs.google.com/spreadsheets/d/1Tp0p0TXWaR0-l9x9-KPdCb-kJDgelJKXZD5nAzbrM_A/edit#gid=0)
