@@ -20,7 +20,7 @@ Some Crafting Recipes in this Wiki are out of date. We recommend using [JEI](htt
 + [[Holy Cross]]
 + [[Javelin]]
 + [[Katana]]
-+ [[Keris]]
++ [[Kris]]
 + [[Knife]]
 + [[Mace]]
 + [[Musket]]
