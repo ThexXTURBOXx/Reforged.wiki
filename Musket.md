@@ -4,20 +4,20 @@
 
 + Age: [[Gunpowder]]
 + Roles: [[Hunting]]
-+ Texture: ![Musket Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/musket.png)
++ Texture: ![Musket Texture](https://github.com/ThexXTURBOXx/Reforged/blob/1.11.2/resources/assets/reforged/textures/items/musket.png)
 + Damage: 4
 
 ## Special
 
 When activated, the Musket shoots a Musket Ball in the direction the player is looking.
 Currently there are 5 different variants of the Musket, they have a Bayonet and have better melee damage:
-+ ![Wooden Musket Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/wooden_musket.png)
-+ ![Stone Musket Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/stone_musket.png)
-+ ![Iron Musket Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/iron_musket.png)
-+ ![Golden Musket Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/golden_musket.png)
-+ ![Diamond Musket Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/diamond_musket.png)
++ ![Wooden Musket Texture](https://github.com/ThexXTURBOXx/Reforged/blob/1.11.2/resources/assets/reforged/textures/items/wooden_musket.png)
++ ![Stone Musket Texture](https://github.com/ThexXTURBOXx/Reforged/blob/1.11.2/resources/assets/reforged/textures/items/stone_musket.png)
++ ![Iron Musket Texture](https://github.com/ThexXTURBOXx/Reforged/blob/1.11.2/resources/assets/reforged/textures/items/iron_musket.png)
++ ![Golden Musket Texture](https://github.com/ThexXTURBOXx/Reforged/blob/1.11.2/resources/assets/reforged/textures/items/golden_musket.png)
++ ![Diamond Musket Texture](https://github.com/ThexXTURBOXx/Reforged/blob/1.11.2/resources/assets/reforged/textures/items/diamond_musket.png)
 
-+ Musket Ball Texture:![Musket Ball Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/musket_bullet.png)
++ Musket Ball Texture:![Musket Ball Texture](https://github.com/ThexXTURBOXx/Reforged/blob/1.11.2/resources/assets/reforged/textures/items/musket_bullet.png)
 
 ## Crafting
 
