@@ -4,7 +4,7 @@
 
 + Age: [[Primitive]]
 + Roles: [[Hunting]], [[Melee]]
-+ Texture: ![Firerod Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/firerod.png)
++ Texture: ![Firerod Texture](https://github.com/ThexXTURBOXx/Reforged/blob/1.11.2/resources/assets/reforged/textures/items/firerod.png)
 + Melee damage: 1.5
 
 ## Special
