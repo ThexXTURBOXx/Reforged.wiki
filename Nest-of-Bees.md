@@ -4,7 +4,7 @@
 
 + Age: [[Gunpowder]]
 + Roles: [[Crowd Control]], [[Siege]]
-+ Texture: ![Nest of Bees Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/nob_filled.png)
++ Texture: ![Nest of Bees Texture](https://github.com/ThexXTURBOXx/Reforged/blob/1.11.2/resources/assets/reforged/textures/items/nob_filled.png)
 + Melee damage: 1
 
 ## Special
