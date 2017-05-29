@@ -4,11 +4,11 @@
 
 + Age: [[Medieval]]
 + Roles: [[Melee]]
-+ Texture (Wooden): ![Pike Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/pike_wood.png)
-+ Texture (Stone): ![Pike Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/pike_stone.png)
-+ Texture (Iron): ![Pike Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/pike_iron.png)
-+ Texture (Golden): ![Pike Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/pike_gold.png)
-+ Texture (Diamond): ![Pike Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/pike_diamond.png)
++ Texture (Wooden): ![Pike Texture](https://github.com/ThexXTURBOXx/Reforged/blob/1.11.2/resources/assets/reforged/textures/items/pike_wood.png)
++ Texture (Stone): ![Pike Texture](https://github.com/ThexXTURBOXx/Reforged/blob/1.11.2/resources/assets/reforged/textures/items/pike_stone.png)
++ Texture (Iron): ![Pike Texture](https://github.com/ThexXTURBOXx/Reforged/blob/1.11.2/resources/assets/reforged/textures/items/pike_iron.png)
++ Texture (Golden): ![Pike Texture](https://github.com/ThexXTURBOXx/Reforged/blob/1.11.2/resources/assets/reforged/textures/items/pike_gold.png)
++ Texture (Diamond): ![Pike Texture](https://github.com/ThexXTURBOXx/Reforged/blob/1.11.2/resources/assets/reforged/textures/items/pike_diamond.png)
 + Melee damage: 
 
 ## Special
