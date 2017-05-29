@@ -4,6 +4,7 @@
 
 + Age: [[Medieval]]
 + Roles: [[Hunting]]
++ Texture: ![Crossbow Texture](https://github.com/ThexXTURBOXx/Reforged/blob/1.11.2/resources/assets/reforged/textures/items/crossbow_2.png)
 + Melee damage: 1
 
 ## Special
