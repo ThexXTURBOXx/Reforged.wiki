@@ -4,11 +4,11 @@
 
 + Age: [[Medieval]]
 + Roles: [[Melee]]
-+ Texture (Wooden): ![Katana Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/katana_wood.png)
-+ Texture (Stone): ![Katana Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/katana_stone.png)
-+ Texture (Iron): ![Katana Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/katana_stone.png)
-+ Texture (Golden): ![Katana Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/katana_gold.png)
-+ Texture (Diamond): ![Katana Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/katana_diamond.png)
++ Texture (Wooden): ![Katana Texture](https://github.com/ThexXTURBOXx/Reforged/blob/1.11.2/resources/assets/reforged/textures/items/katana_wood.png)
++ Texture (Stone): ![Katana Texture](https://github.com/ThexXTURBOXx/Reforged/blob/1.11.2/resources/assets/reforged/textures/items/katana_stone.png)
++ Texture (Iron): ![Katana Texture](https://github.com/ThexXTURBOXx/Reforged/blob/1.11.2/resources/assets/reforged/textures/items/katana_stone.png)
++ Texture (Golden): ![Katana Texture](https://github.com/ThexXTURBOXx/Reforged/blob/1.11.2/resources/assets/reforged/textures/items/katana_gold.png)
++ Texture (Diamond): ![Katana Texture](https://github.com/ThexXTURBOXx/Reforged/blob/1.11.2/resources/assets/reforged/textures/items/katana_diamond.png)
 + Melee damage: 
 
 ## Special
