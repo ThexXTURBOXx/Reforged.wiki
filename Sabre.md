@@ -4,11 +4,11 @@
 
 + Age: [[Medieval]]
 + Roles: [[Melee]]
-+ Texture (Wooden): ![Sabre Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/saber_wood.png)
-+ Texture (Stone): ![Sabre Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/saber_stone.png)
-+ Texture (Iron): ![Sabre Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/saber_iron.png)
-+ Texture (Golden): ![Sabre Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/saber_gold.png)
-+ Texture (Diamond): ![Sabre Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/saber_diamond.png)
++ Texture (Wooden): ![Sabre Texture](https://github.com/ThexXTURBOXx/Reforged/blob/1.11.2/resources/assets/reforged/textures/items/saber_wood.png)
++ Texture (Stone): ![Sabre Texture](https://github.com/ThexXTURBOXx/Reforged/blob/1.11.2/resources/assets/reforged/textures/items/saber_stone.png)
++ Texture (Iron): ![Sabre Texture](https://github.com/ThexXTURBOXx/Reforged/blob/1.11.2/resources/assets/reforged/textures/items/saber_iron.png)
++ Texture (Golden): ![Sabre Texture](https://github.com/ThexXTURBOXx/Reforged/blob/1.11.2/resources/assets/reforged/textures/items/saber_gold.png)
++ Texture (Diamond): ![Sabre Texture](https://github.com/ThexXTURBOXx/Reforged/blob/1.11.2/resources/assets/reforged/textures/items/saber_diamond.png)
 + Melee damage: 
 
 ## Special
