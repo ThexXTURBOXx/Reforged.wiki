@@ -30,7 +30,7 @@ Some Crafting Recipes in this Wiki are out of date. We recommend using [JEI](htt
 
 
 ## Planned
-### (design ideas and/or textures exist, *maybe* release in 0.7)
+### (design ideas and/or textures exist, *maybe* release in any near future releases)
 
 + [[Lance]]
 + [[Rapier]]
