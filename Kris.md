@@ -4,7 +4,7 @@
 
 + Age: [[Medieval]]
 + Roles: [[Melee]]
-+ Texture: ![Kris Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/keris.png)
++ Texture: ![Kris Texture](https://github.com/ThexXTURBOXx/Reforged/blob/1.11.2/resources/assets/reforged/textures/items/keris.png)
 + Melee damage: ?
 
 ## Special
