@@ -4,7 +4,7 @@
 
 + Age: [[Primitive]]
 + Roles: [[Hunting]], [[Crowd Control]]
-+ Texture: ![Javelin Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/javelin.png)
++ Texture: ![Javelin Texture](https://github.com/ThexXTURBOXx/Reforged/blob/1.11.2/resources/assets/reforged/textures/items/javelin.png)
 + Melee damage: 3
 
 ## Special
