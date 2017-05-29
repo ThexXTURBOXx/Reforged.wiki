@@ -22,7 +22,6 @@
    + [[Gunpowder]]
      + [[Blunderbuss]]
      + [[Dynamite]]
-     + [[Mortar]]
      + [[Musket]]
      + [[Nest Of Bees]]
  + Other
