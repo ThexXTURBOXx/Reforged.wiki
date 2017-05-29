@@ -4,12 +4,12 @@
 
 + Age: [[Gunpowder]]
 + Roles: [[Hunting]], [[Crowd Control]]
-+ Texture: ![Blunderbuss Texture](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/blunderbuss.png)
++ Texture: ![Blunderbuss Texture](https://github.com/ThexXTURBOXx/Reforged/blob/1.11.2/resources/assets/reforged/textures/items/blunderbuss.png)
 + Damage: 4
 
 ## Special
 
-When activated, the Blunderbuss shoots (currently) 10 Blunderbuss Shots ![Blunderbuss Shot](https://github.com/TheOnlySilverClaw/Reforged/blob/master/resources/assets/reforged/textures/items/blunderbuss_shot.png) in the direction the player is looking. They are spreaded, so in fact the weapon does AoE-Damage.
+When activated, the Blunderbuss shoots (currently) 10 Blunderbuss Shots ![Blunderbuss Shot](https://github.com/ThexXTURBOXx/Reforged/blob/1.11.2/resources/assets/reforged/textures/items/blunderbuss_shot.png) in the direction the player is looking. They are spreaded, so in fact the weapon does AoE-Damage.
 
 ## Crafting
 
