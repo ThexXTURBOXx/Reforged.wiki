@@ -25,7 +25,7 @@
      + [[Musket]]
      + [[Nest Of Bees]]
  + Other
-     + [[Old Balkon's Textures]]
+     + [[Old Balkons Textures]]
      + [[Custom Crafting Recipes]]
      + [[Useful Utilities]]
      + [[Mod Integration]]
