@@ -7,7 +7,7 @@
 + Texture (Wooden): ![Wooden Boomerang Texture](https://github.com/ThexXTURBOXx/Reforged/blob/1.12/src/main/resources/assets/reforged/textures/items/boomerang_wood.png)
 + Texture (Stone): ![Stone Boomerang Texture](https://github.com/ThexXTURBOXx/Reforged/blob/1.12/src/main/resources/assets/reforged/textures/items/boomerang_stone.png)
 + Texture (Iron): ![Iron Boomerang Texture](https://github.com/ThexXTURBOXx/Reforged/blob/1.12/src/main/resources/assets/reforged/textures/items/boomerang_iron.png)
-+ Texture (Gold): ![Golden Boomerang Texture](https://github.com/ThexXTURBOXx/Reforged/blob/1.12/src/main/resources/assets/reforged/textures/items/bomerang_gold.png)
++ Texture (Gold): ![Golden Boomerang Texture](https://github.com/ThexXTURBOXx/Reforged/blob/1.12/src/main/resources/assets/reforged/textures/items/boomerang_gold.png)
 + Texture (Diamond): ![Diamond Boomerang Texture](https://github.com/ThexXTURBOXx/Reforged/blob/1.12/src/main/resources/assets/reforged/textures/items/boomerang_diamond.png)
 + Melee damage: different
 + *Can be enchanted* (See [Enchantments](Boomerang#enchantments))
