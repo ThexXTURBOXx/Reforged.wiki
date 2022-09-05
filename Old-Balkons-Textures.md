@@ -1,8 +1,6 @@
-# Old Balkon's Textures
-
 ## Resourcepack
 
-I, Nico (HyperSpeeed), created a resourcepack, which brings back old memories of Balkon's Weapons mod. It contains Balkon's Textures, if you prefer them over the new ones. If you want to download it, you are perfectly right here.
+I, Nico (HyperSpeeed), have created a resource pack that brings back old memories of Balkon's Weapons Mod. It contains Balkon's textures, just in case you prefer them to the new ones. If you want to download it, you've come to the right place.
 
 ## Download
 
