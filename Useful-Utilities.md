@@ -1,6 +1,6 @@
 ## Reload-Overlay
 
-All weapons, which have to get reloaded (except the crossbow, *for now*) will show you how long they still have to get reloaded in the hotbar.
+All weapons, which have to get reloaded will show you how long they still have to get reloaded in the hotbar.
 
 ## Mod Integration
 
