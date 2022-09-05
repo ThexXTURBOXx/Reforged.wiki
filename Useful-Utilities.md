@@ -15,14 +15,4 @@ There is an Ingame-Wiki created by DenTheUA and fixed/extended by ThexXTURBOXx. 
 Zombies can spawn with weapons of our mod, they could deal some damage :)
 But they can only spawn with weapons tier wood - gold (no diamond)!
 
-## Translations
-
-Thanks to those awesome people for translations!
- - German: [Silvercatcher](https://github.com/TheOnlySilverClaw) & [ThexXTURBOXx](https://github.com/ThexXTURBOXx)
- - British English: [Silvercatcher](https://github.com/TheOnlySilverClaw) & [ThexXTURBOXx](https://github.com/ThexXTURBOXx)
- - American English: [Silvercatcher](https://github.com/TheOnlySilverClaw) & [ThexXTURBOXx](https://github.com/ThexXTURBOXx)
- - French: [Silvercatcher](https://github.com/TheOnlySilverClaw)
- - Polish: [CorruptedSlime](https://github.com/CorruptedSlime)
- - Russian: [DenTheUA](https://github.com/DenTheUA)
- - Ukrainian: [DenTheUA](https://github.com/DenTheUA)
- - Latin: [ThexXTURBOXx](https://github.com/ThexXTURBOXx)
+## Thanks to [all these people](https://github.com/ThexXTURBOXx/Reforged/wiki/Wall-of-Fame)
