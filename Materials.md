@@ -8,4 +8,4 @@ Vanilla:
  + Diamond: The best, you know ^^
 
 Mod-based:
- + Future: *Possibly:* Copper, Silver, Tin, Lead, ... All those XD
+ + Future: *Possibly:* Copper, Silver, Tin, Lead, ... All those :)
