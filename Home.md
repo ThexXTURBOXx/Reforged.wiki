@@ -1,7 +1,7 @@
 Welcome to the Reforged wiki!
 
-If you want to download our mod, do that on [GitHub](http://github.com/TheOnlySilverClaw/Reforged/releases) or [CurseForge](http://minecraft.curseforge.com/projects/reforged-balkons-weapons-1-8).<br>
-Some Crafting Recipes in this Wiki are out of date. We recommend using [JEI](http://minecraft.curseforge.com/projects/just-enough-items-jei) or [NEI](http://chickenbones.net/Pages/links.html).
+If you want to download our mod, do that on [GitHub](http://github.com/ThexXTURBOXx/Reforged/releases) or [CurseForge](https://www.curseforge.com/minecraft/mc-mods/reforged).<br>
+Some Crafting Recipes in this Wiki are out of date. We recommend using [JEI](https://www.curseforge.com/minecraft/mc-mods/jei) or [NEI](https://www.curseforge.com/minecraft/mc-mods/not-enough-items-1-8).
 
 # Status of Weapons
 
