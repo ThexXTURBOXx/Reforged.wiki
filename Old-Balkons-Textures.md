@@ -6,7 +6,10 @@ I (ThexXTURBOXx) created a resourcepack, which brings back old memories of Balko
 
 ## Download
 
-|  | 1.8.x | 1.9.x/1.10.x | 1.11.x/1.12.x |
+|  | 1.8+ | 1.9.4/1.10+ | 1.11+/1.12+ |
 | ------------- | ------------- | ------------- | ------------- |
 | v0.7.4 | [Download](http://femtopedia.de/RGB/ReforgedGetsBalkoned-1.8-0.7.4.zip) | [Download](http://femtopedia.de/RGB/ReforgedGetsBalkoned-1.9-0.7.4.zip) | [Download](http://femtopedia.de/RGB/ReforgedGetsBalkoned-1.11-0.7.4.zip) |
-| v0.7.5 | Same as above | Same as above | Same as above |
+| v0.7.5 | **Doesn't exist** | Same as above | Same as above |
+| v0.7.6 | **Doesn't exist** | **Doesn't exist** | Same as above |
+| v0.7.7 | **Doesn't exist** | **Doesn't exist** | Same as above |
+| v0.7.8 | **Doesn't exist** | Same as above | Same as above |
